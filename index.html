@@ -12,8 +12,8 @@
 
   <!-- Tvoj pravi manifest.json i ikone za Android & iOS -->
   <link rel="manifest" href="manifest.json" />
-  <link rel="apple-touch-icon" href="Gemini_Generated_Image_251e8811e9d2d632.jpeg" />
-  <link rel="icon" type="image/jpeg" href="Gemini_Generated_Image_251e8811e9d2d632.jpeg" />
+  <link rel="apple-touch-icon" href="icon-512.png" />
+  <link rel="icon" type="image/png" href="icon-512.png" />
 
   <!-- Font Inter & Tailwind CSS -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -101,11 +101,26 @@
   <!-- ==================== SPLASH SCREEN (LOGO PRI POKRETANJU) ==================== -->
   <div id="splashScreen" class="fixed inset-0 z-[100] bg-[#0a0a0a] flex flex-col items-center justify-center transition-opacity duration-500">
     <div class="splash-logo-anim flex flex-col items-center gap-4">
-      <div class="w-24 h-24 rounded-3xl bg-bgCard border border-accent/30 shadow-2xl shadow-accent/10 flex items-center justify-center overflow-hidden p-1">
-        <img src="Gemini_Generated_Image_251e8811e9d2d632.jpeg" alt="FitProgres" class="w-full h-full object-cover rounded-2xl"
+      <div class="w-24 h-24 rounded-3xl bg-[#0d0d0d] border border-accent/30 shadow-2xl shadow-accent/10 flex items-center justify-center overflow-hidden p-2">
+        <img src="icon-512.png" alt="FitProgres" class="w-full h-full object-cover rounded-2xl"
              onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-        <svg style="display:none" class="w-12 h-12 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M6.5 6.5h11"/><path d="M6.5 17.5h11"/><path d="M6 20v-2a6 6 0 1 1 12 0v2"/><path d="M6 4v2a6 6 0 1 0 12 0V4"/>
+        <svg style="display:none" class="w-full h-full" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Lijevi tegovi -->
+          <rect x="10" y="53" width="6" height="14" rx="2" fill="#d8ff00"/>
+          <rect x="18" y="42" width="9" height="36" rx="3" fill="#d8ff00"/>
+          <rect x="29" y="34" width="11" height="52" rx="3.5" fill="#d8ff00"/>
+          <rect x="31" y="42" width="4" height="36" rx="1.5" fill="#18181b"/>
+          <!-- Šipka -->
+          <rect x="40" y="55" width="40" height="10" rx="2" fill="#d8ff00"/>
+          <!-- Desni tegovi -->
+          <rect x="80" y="34" width="11" height="52" rx="3.5" fill="#d8ff00"/>
+          <rect x="85" y="42" width="4" height="36" rx="1.5" fill="#18181b"/>
+          <rect x="93" y="42" width="9" height="36" rx="3" fill="#d8ff00"/>
+          <rect x="104" y="53" width="6" height="14" rx="2" fill="#d8ff00"/>
+          <!-- Strelica progresa -->
+          <path d="M40 50 L58 32 L68 42 L86 24 L80 20 L95 16 L91 31 L87 26 L68 46 L58 36 Z" fill="#d8ff00" stroke="#0d0d0d" stroke-width="2" stroke-linejoin="round"/>
+          <!-- Munja -->
+          <path d="M62 46 L46 72 H57 L48 102 L76 66 H63 L72 46 Z" fill="#d8ff00" stroke="#0d0d0d" stroke-width="2.5" stroke-linejoin="round"/>
         </svg>
       </div>
       <div class="text-center">
@@ -120,11 +135,19 @@
     <div class="max-w-lg mx-auto px-4 py-3 flex items-center justify-between gap-2">
       <div class="min-w-0">
         <div class="flex items-center gap-2">
-          <div class="w-7 h-7 rounded-lg bg-accent/15 border border-accent/30 flex items-center justify-center shrink-0 overflow-hidden">
-            <img src="Gemini_Generated_Image_251e8811e9d2d632.jpeg" alt="FitProgres" class="w-full h-full object-cover"
+          <div class="w-8 h-8 rounded-lg bg-[#0d0d0d] border border-accent/30 flex items-center justify-center shrink-0 overflow-hidden p-0.5">
+            <img src="icon-512.png" alt="FitProgres" class="w-full h-full object-cover rounded-md"
                  onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
-            <svg style="display:none" class="w-4 h-4 text-accent" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M6.5 6.5h11"/><path d="M6.5 17.5h11"/><path d="M6 20v-2a6 6 0 1 1 12 0v2"/><path d="M6 4v2a6 6 0 1 0 12 0V4"/>
+            <svg style="display:none" class="w-full h-full" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="53" width="6" height="14" rx="2" fill="#d8ff00"/>
+              <rect x="18" y="42" width="9" height="36" rx="3" fill="#d8ff00"/>
+              <rect x="29" y="34" width="11" height="52" rx="3.5" fill="#d8ff00"/>
+              <rect x="40" y="55" width="40" height="10" rx="2" fill="#d8ff00"/>
+              <rect x="80" y="34" width="11" height="52" rx="3.5" fill="#d8ff00"/>
+              <rect x="93" y="42" width="9" height="36" rx="3" fill="#d8ff00"/>
+              <rect x="104" y="53" width="6" height="14" rx="2" fill="#d8ff00"/>
+              <path d="M40 50 L58 32 L68 42 L86 24 L80 20 L95 16 L91 31 L87 26 L68 46 L58 36 Z" fill="#d8ff00" stroke="#0d0d0d" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M62 46 L46 72 H57 L48 102 L76 66 H63 L72 46 Z" fill="#d8ff00" stroke="#0d0d0d" stroke-width="2.5" stroke-linejoin="round"/>
             </svg>
           </div>
           <h1 class="text-base font-bold tracking-tight text-white truncate">FitProgres</h1>
